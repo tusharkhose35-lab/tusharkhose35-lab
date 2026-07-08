@@ -82,7 +82,7 @@ Spring Boot • React • MySQL • JWT • Spring Security
 
 LinkedIn: https://www.linkedin.com/in/tushar-khose-7783282a2/
 
-Email: your-email@gmail.com
+Email: tusharkhose35@gmail.com
 
 GitHub: https://github.com/tusharkhose35-lab
 
